@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Document</title>
+	</head>
+	<body>
+		<div id="items"></div>
+		<script>
+			const container = document.getElementById("items");
+
+			async function readImage() {
+				const response = await fetch("images.json");
+				const images = await response.json();
+
+				images.forEach((image) => {
+					const paragraph = document.createElement("p");
+
+					const picture = document.createElement("img");
+
+					paragraph.textContent = image.title;
+					picture.src = image.url;
+
+					container.append(paragraph, picture);
+				});
+			}
+			readImage();
+		</script>
+
+		<style>
+			#items p {
+				color: darkblue;
+				font-size: 20px;
+				font-weight: bold;
+				text-align: center;
+				margin-bottom: 8px;
+			}
+		</style>
+	</body>
+</html>

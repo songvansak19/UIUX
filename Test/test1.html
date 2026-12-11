@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div id="gray1">
+            <p id="child1">Child</p>
+        </div>
+        <div id="gray2">
+            <p id="child1">Child</p>
+        </div>
+        <div id="gray3">
+            <p id="child1">Child</p>
+        </div>
+        <div id="gray4">
+            <p id="child1">Child</p>
+        </div>
+    </div>
+
+    <style>
+        .container {
+            display: inline-grid;
+            grid-template-columns: repeat(2, 200px);
+            grid-template-rows: repeat(2, 200px);
+            gap: 50px;
+            padding: 50px;
+            border: 2px solid black;
+            border-radius: 5px;
+        }
+
+        .container div {
+            max-width: 200px;
+            max-height: 200px;
+            display: flex;
+            border-color: black;
+            border-radius: 5px;
+            background-color: gray;
+            padding: 10px 10px;
+        }
+
+        .container p {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: orange;
+            border-radius: 3px;
+            width: 50px;
+            height: 50px;
+            margin: 0px;
+        }
+
+        #gray1 {
+            justify-content: flex-end;
+        }
+
+        #gray2 {
+            justify-content: center;
+            align-items: center;
+        }
+
+        #gray3 {
+            align-items: end;
+        }
+
+        #gray4 {
+            align-items: center;
+        }
+    </style>
+</body>
+</html>

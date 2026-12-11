@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Button Groups</title>
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				padding: 16px;
+				font-family: Arial, sans-serif;
+				color: #555;
+			}
+
+			.showcase {
+				width: min(100%, 946px);
+			}
+
+			.showcase-row {
+				display: grid;
+				grid-template-columns: 154px minmax(0, 1fr);
+				align-items: center;
+			}
+
+			.showcase-row h2 {
+				margin: 0;
+				font-size: 24px;
+				font-weight: 700;
+			}
+
+			.panel {
+				border: 5px solid #111;
+				box-shadow: 2px 4px 5px rgb(0 0 0 / 25%);
+			}
+
+			.horizontal-row {
+				margin-bottom: 38px;
+			}
+
+			.horizontal-panel {
+				display: flex;
+				height: 104px;
+				align-items: center;
+				padding: 18px 24px;
+			}
+
+			.button-group {
+				display: inline-flex;
+				overflow: hidden;
+				border-radius: 7px;
+			}
+
+			.group-button {
+				min-width: 66px;
+				height: 50px;
+				padding: 0 17px;
+				border: 0;
+				background: #4b76f6;
+				color: #fff;
+				font: inherit;
+				font-size: 20px;
+				cursor: pointer;
+			}
+
+			.group-button:hover {
+				background: #3e68df;
+			}
+
+			.group-button:focus-visible,
+			.page-button:focus-visible {
+				position: relative;
+				z-index: 1;
+				outline: 3px solid rgb(75 118 246 / 45%);
+				outline-offset: 2px;
+			}
+
+			.pagination-row {
+				margin-bottom: 59px;
+			}
+
+			.pagination-panel {
+				display: flex;
+				width: 445px;
+				height: 96px;
+				align-items: center;
+				padding: 18px 26px;
+			}
+
+			.page-button {
+				width: 44px;
+				height: 50px;
+				margin-left: -1px;
+				border: 1px solid #aeb4b8;
+				background: #fff;
+				color: #858b90;
+				font: inherit;
+				font-size: 20px;
+				cursor: pointer;
+			}
+
+			.page-button:first-child {
+				margin-left: 0;
+				border-radius: 8px 0 0 8px;
+			}
+
+			.page-button:last-child {
+				border-radius: 0 8px 8px 0;
+			}
+
+			.page-button:hover:not(.active) {
+				background: #f3f4f5;
+			}
+
+			.page-button.active {
+				border-color: #7b8085;
+				background: #7b8085;
+				color: #fff;
+				font-weight: 700;
+			}
+
+			.vertical-panel {
+				display: flex;
+				width: 152px;
+				height: 340px;
+				align-items: center;
+				justify-content: center;
+				padding: 18px;
+			}
+
+			.vertical-group {
+				display: flex;
+				width: 96px;
+				flex-direction: column;
+				overflow: hidden;
+				border-radius: 7px;
+			}
+
+			.vertical-group .group-button {
+				width: 100%;
+				min-width: 0;
+				height: 49px;
+				padding: 0;
+			}
+
+			@media (max-width: 620px) {
+				.showcase-row {
+					grid-template-columns: 1fr;
+					gap: 12px;
+				}
+
+				.showcase-row h2 {
+					font-size: 21px;
+				}
+
+				.horizontal-panel {
+					height: auto;
+					min-height: 100px;
+					padding: 16px;
+				}
+
+				.pagination-panel {
+					width: min(100%, 445px);
+					padding: 16px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<main class="showcase">
+			<section class="showcase-row horizontal-row" aria-labelledby="horizontal-heading">
+				<h2 id="horizontal-heading">Horizontal:</h2>
+				<div class="panel horizontal-panel">
+					<div class="button-group" role="group" aria-label="Horizontal buttons">
+						<button class="group-button" type="button">Left</button>
+						<button class="group-button" type="button">Middle</button>
+						<button class="group-button" type="button">Right</button>
+					</div>
+				</div>
+			</section>
+
+			<section class="showcase-row pagination-row" aria-label="Pagination">
+				<div aria-hidden="true"></div>
+				<nav class="panel pagination-panel" aria-label="Page navigation">
+					<button class="page-button" type="button" aria-label="Page 1">1</button>
+					<button class="page-button" type="button" aria-label="Page 2">2</button>
+					<button class="page-button" type="button" aria-label="Page 3">3</button>
+					<button class="page-button active" type="button" aria-label="Page 4" aria-current="page">4</button>
+				</nav>
+			</section>
+
+			<section class="showcase-row vertical-row" aria-labelledby="vertical-heading">
+				<h2 id="vertical-heading">Vertical:</h2>
+				<div class="panel vertical-panel">
+					<div class="vertical-group" role="group" aria-label="Vertical buttons">
+						<button class="group-button" type="button">Button</button>
+						<button class="group-button" type="button">Button</button>
+						<button class="group-button" type="button">Button</button>
+						<button class="group-button" type="button">Button</button>
+						<button class="group-button" type="button">Button</button>
+						<button class="group-button" type="button">Button</button>
+					</div>
+				</div>
+			</section>
+		</main>
+	</body>
+</html>

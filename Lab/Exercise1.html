@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Button Styles</title>
+		<style>
+			* {
+				box-sizing: border-box;
+			}
+
+			body {
+				margin: 0;
+				padding: 8px 24px 32px;
+				font-family: Arial, sans-serif;
+				color: #444;
+			}
+			.showcase {
+				width: min(100%, 1100px);
+			}
+
+			.page-header h1 {
+				margin: 0;
+				font-size: 20px;
+				font-weight: 400;
+			}
+
+			.btn-link {
+				color: #4b76f6;
+			}
+
+			.showcase-row {
+				display: grid;
+				grid-template-columns: 245px minmax(0, 1fr);
+				align-items: center;
+				gap: 0;
+				margin-bottom: 16px;
+			}
+
+			.showcase-row h2 {
+				margin: 0;
+				font-size: 23px;
+				font-weight: 700;
+			}
+
+			.panel {
+				border: 4px solid #111;
+				padding: 26px;
+				box-shadow: 2px 4px 5px rgb(0 0 0 / 25%);
+			}
+
+			.basic-panel {
+				display: flex;
+				min-height: 128px;
+				align-items: center;
+				gap: 10px;
+				flex-wrap: wrap;
+			}
+
+			.btn {
+				display: inline-flex;
+				min-height: 42px;
+				align-items: center;
+				justify-content: center;
+				gap: 8px;
+				padding: 0 16px;
+				border: 1px solid #dedede;
+				border-radius: 7px;
+				background: #fff;
+				color: #444;
+				font: inherit;
+				font-size: 16px;
+				line-height: 1.2;
+				white-space: nowrap;
+				cursor: pointer;
+			}
+
+			.btn:not(:disabled):hover {
+				filter: brightness(0.96);
+			}
+
+			.btn:focus-visible {
+				outline: 3px solid rgb(75 118 246 / 35%);
+				outline-offset: 2px;
+			}
+
+			.btn-primary {
+				border-color: #4b76f6;
+				background: #4b76f6;
+				color: #fff;
+			}
+
+			.btn-dashed {
+				border-style: dashed;
+			}
+
+			.btn-text {
+				border-color: transparent;
+				background: transparent;
+			}
+
+			.btn-link {
+				border-color: transparent;
+				background: transparent;
+				text-decoration: none;
+			}
+
+			.rounded-panel {
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				min-height: 148px;
+				gap: 10px;
+			}
+
+			.rounded-button-row {
+				display: flex;
+				align-items: center;
+				gap: 10px;
+				flex-wrap: wrap;
+			}
+
+			.round-btn {
+				min-width: 44px;
+				height: 44px;
+				padding: 0 14px;
+				border-radius: 24px;
+			}
+
+			.round-icon {
+				width: 44px;
+				padding: 0;
+			}
+
+			.round-square {
+				width: 44px;
+				padding: 0;
+				border-radius: 8px;
+			}
+
+			.icon {
+				display: block;
+				width: 20px;
+				height: 20px;
+				flex: 0 0 auto;
+				fill: none;
+				stroke: currentColor;
+				stroke-width: 2;
+				stroke-linecap: round;
+				stroke-linejoin: round;
+			}
+
+			.block-panel {
+				display: flex;
+				flex-direction: column;
+				gap: 10px;
+				padding: 24px 26px;
+			}
+
+			.btn-block {
+				width: 100%;
+			}
+
+			.btn:disabled {
+				border-color: #dedede;
+				background: #f5f5f5;
+				color: #bfbfbf;
+				cursor: not-allowed;
+			}
+
+			@media (max-width: 700px) {
+				body {
+					padding-right: 16px;
+					padding-left: 16px;
+				}
+
+				.showcase-row {
+					grid-template-columns: 1fr;
+					gap: 12px;
+				}
+
+				.showcase-row h2 {
+					font-size: 20px;
+				}
+
+				.panel {
+					padding: 18px;
+				}
+
+			}
+
+			@media (max-width: 420px) {
+				.rounded-button-row {
+					gap: 8px;
+				}
+			}
+		</style>
+	</head>
+	<body>
+		<main class="showcase">
+			<section class="showcase-row" aria-labelledby="basic-heading">
+				<h2 id="basic-heading">Basic buttons:</h2>
+				<div class="panel basic-panel">
+					<button class="btn btn-primary" type="button">Primary Button</button>
+					<button class="btn" type="button">Default Button</button>
+					<button class="btn btn-dashed" type="button">Dashed Button</button>
+					<button class="btn btn-text" type="button">Text Button</button>
+					<button class="btn btn-link" type="button">Link Button</button>
+				</div>
+			</section>
+
+			<section class="showcase-row" aria-labelledby="rounded-heading">
+				<h2 id="rounded-heading">Rounded buttons:</h2>
+				<div class="panel rounded-panel">
+					<div class="rounded-button-row">
+						<button class="btn btn-primary round-btn round-icon" type="button" aria-label="Search">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+						</button>
+						<button class="btn btn-primary round-btn round-icon" type="button" aria-label="A">A</button>
+						<button class="btn btn-primary round-btn" type="button">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+							Search
+						</button>
+						<button class="btn round-btn round-icon" type="button" aria-label="Search">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+						</button>
+						<button class="btn round-btn" type="button">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+							Search
+						</button>
+					</div>
+					<div class="rounded-button-row">
+						<button class="btn round-btn round-icon" type="button" aria-label="Search">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+						</button>
+						<button class="btn round-btn" type="button">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+							Search
+						</button>
+						<button class="btn btn-dashed round-btn round-icon" type="button" aria-label="Search">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+						</button>
+						<button class="btn btn-dashed round-btn" type="button">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+							Search
+						</button>
+						<button class="btn round-btn round-square" type="button" aria-label="Search">
+							<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+								<circle cx="10.8" cy="10.8" r="6.8"></circle>
+								<path d="m16 16 5 5"></path>
+							</svg>
+						</button>
+					</div>
+				</div>
+			</section>
+
+			<section class="showcase-row" aria-labelledby="block-heading">
+				<h2 id="block-heading">Block buttons:</h2>
+				<div class="panel block-panel">
+					<button class="btn btn-primary btn-block" type="button">Primary</button>
+					<button class="btn btn-block" type="button">Default</button>
+					<button class="btn btn-dashed btn-block" type="button">Dashed</button>
+					<button class="btn btn-block" type="button" disabled>disabled</button>
+					<button class="btn btn-text btn-block" type="button">text</button>
+					<button class="btn btn-link btn-block" type="button">Link</button>
+				</div>
+			</section>
+		</main>
+	</body>
+</html>
