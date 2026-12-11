@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+</head>
+
+<body>
+    <nav>
+        <h3>Mrs. College Guide</h3>
+        <div class="navigation">
+            <p>Universities</p>
+            <p>Courses</p>
+            <p>Community</p>
+            <p>News</p>
+            <p>About</p>
+        </div>
+        <div class="buttons">
+            <button>LOGIN</button>
+            <button>SIGN UP</button>
+        </div>
+    </nav>
+    <div class="container" id="container1">
+        <h2>Find Your Future Today</h2>
+        <p>The Ultimate Guide to Unoveristies Worldwide</p>
+    </div>
+    <p id="text">
+        Explore your options and make informed decisions with our comprehensive guide to universities
+        around the world. Discover top-ranked institutions, explore diverse programs, and connect with likeminded
+        individuals to build your academic future. With easy-to-use search tools, in-depth profiles,
+        and trusted ratings and reviews, we provide everything you need to make the right choice for your
+        academic journey. Start your search today and find your perfect fit!
+    </p>
+    <button id="get_started">
+        GET STARTED
+    </button>
+    <div class="container" id="container2">
+        <div class="cell">
+            <p>icon</p>
+            <div style="padding: 0px 0px; 
+                        border: 0px none">
+                <h3>Find a course</h3>
+                <p>Search by subject,
+                    course or region to
+                    find the right course
+                    for you.</p>
+                <p class="text_button">
+                    GET STARTED
+                </p>
+            </div>
+        </div>
+        <div class="cell">
+            <p>icon</p>
+            <div style="padding: 0px 0px; 
+                        border: 0px none">
+                <h3>Find a university</h3>
+                <p>Search for universities to
+                    find out about courses
+                    and more. </p>
+                <p class="text_button">
+                    GET STARTED
+                </p>
+            </div>
+        </div>
+        <div class="cell">
+            <p>icon</p>
+            <div style="padding: 0px 0px; 
+                        border: 0px none">
+                <h3>Find a course</h3>
+                <p>Search and book open
+                    days to help you make
+                    the right choice.</p>
+                <p class="text_button">
+                    GET STARTED
+                </p>
+            </div>
+        </div>
+    </div>
+    <div class="container" id="container3">
+        <div class="cell">
+            <div>image</div>
+            <h3>Stanford University</h3>
+            <p class="text_button">SEE UNIVERSITY</p>
+        </div>
+        <div class="cell">
+            <div>image</div>
+            <h3>Stanford University</h3>
+            <p class="text_button">SEE UNIVERSITY</p>
+        </div>
+        <div class="cell">
+            <div>image</div>
+            <h3>Stanford University</h3>
+            <p class="text_button">SEE UNIVERSITY</p>
+        </div>
+    </div>
+    <button id="see_all">
+        SEE ALL
+    </button>
+    <div class="container" id="container3">
+        <div class="cell">
+            <div>image</div>
+            <h3>User experience design</h3>
+            <p class="text_button">SEE COURSE GUIDE</p>
+        </div>
+        <div class="cell">
+            <div>image</div>
+            <h3>Computer science</h3>
+            <p class="text_button">SEE COURSE GUIDE</p>
+        </div>
+        <div class="cell">
+            <div>image</div>
+            <h3>Business management</h3>
+            <p class="text_button">SEE COURSE GUIDE</p>
+        </div>
+    </div>
+    <div class="container" id="container4">
+        <p>image</p>
+        <div>
+            <h3>We're here to help</h3>
+            <p>Read through our FAQs and, if you can't find what
+                you're looking for, our experts will be happy to
+                answer your questions.
+            </p>
+            <div class="QA_cell">
+                <button>READ</button>
+                <p style="font-size: 12px;">ASK A QUESTION</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+<footer>
+    <h2>
+        Subscibe to our newsletter
+    </h2>
+    <p>Get expert advice for your journey to university delivered to your inbox each
+        month. It's short, and worthwhile - we promise!
+    </p>
+    <input class="email" placeholder="Email address">
+    <div>
+        <input class="checkbox" type="checkbox"> I confirm I am over 16 and I agree to the Terms and Conditions and
+        Privacy Notice.
+    </div>
+    <div class="cell">
+        <p>Universities</p>
+        <p>Courses</p>
+        <p>Community</p>
+        <p>News</p>
+        <p>About</p>
+    </div>
+    <button>SUBSCIBE NOW</button>
+</footer>
+<style>
+    body {
+        font-family: sans-serif;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    div {
+        padding: 20px 20px;
+        gap: 20px;
+    }
+
+    nav {
+        display: grid;
+        grid-template-columns: 1fr 3fr 1fr;
+        padding: 20px;
+        align-items: center;
+    }
+
+    nav div {
+        padding: 0px 0px;
+        gap: 0px;
+        margin: 0px;
+    }
+
+    nav .navigation {
+        cursor: pointer;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        font-size: 12px;
+        align-items: center;
+        justify-items: center;
+    }
+
+    nav .buttons {
+        display: flex;
+        flex-direction: row-reverse;
+        gap: 10px;
+    }
+
+    nav button {
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        align-self: center;
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        padding-top: 50px
+    }
+
+    #container1 {
+        padding: 0px 0px;
+        gap: 0px;
+        margin: 0px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #container2 .cell {
+        display: grid;
+        grid-template-columns: 1fr 4fr;
+    }
+
+    #container3 .cell {
+        display: flex;
+        padding: 0px 0px;
+        gap: 0px;
+        flex-direction: column;
+    }
+
+    #container3 .cell div {
+        padding: 0px 0px;
+        margin: 0px;
+        margin: 0px;
+    }
+
+    #container3 .cell p,
+    #container3 .cell h3 {
+        margin: 0px;
+    }
+
+    #container4 {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+
+    #container4 div {
+        margin: 0px;
+        padding: 0px 0px;
+    }
+
+    .QA_cell {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .QA_cell button {
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        align-self: center;
+        padding: 10px 20px;
+        width: 150px;
+    }
+
+    .QA_cell p {
+        cursor: pointer;
+        font-size: 12px;
+    }
+
+    .text_button {
+        cursor: pointer;
+        font-size: 12px;
+    }
+
+    .cell {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #text {
+        padding: 0px 100px;
+        text-align: center;
+    }
+
+    #get_started {
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        align-self: center;
+        padding: 10px 20px;
+        width: 150px;
+    }
+
+    #see_all {
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        align-self: center;
+        padding: 10px 20px;
+        width: 150px;
+    }
+
+    footer {
+        background-color: rgb(52, 79, 114);
+        display: flex;
+        flex-direction: column;
+        padding-top: 50px;
+        padding-bottom: 20px;
+        margin: 0px;
+        gap: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    footer div {
+        display: flex;
+        gap: 8px;
+    }
+
+    footer .email {
+        padding: 0px 20px;
+        width: 500px;
+        height: 50px;
+    }
+
+    footer .checkbox {
+        cursor: pointer;
+        margin: 0px;
+        width: 25px;
+        height: 25px;
+    }
+
+    footer .cell {
+        padding: 0px 0px;
+        margin: 0px;
+        cursor: pointer;
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 100px;
+        align-items: center;
+        justify-items: center;
+    }
+
+    footer button {
+        cursor: pointer;
+        border-radius: 5px;
+        display: block;
+        align-self: center;
+        font-size: 12px;
+        padding: 10px 20px;
+    }
+</style>
+
+</html>

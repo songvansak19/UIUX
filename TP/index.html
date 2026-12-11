@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="body">
+        <div class="page_header">
+            <p>Page Header</p>
+        </div>
+        <div class="nav">
+            <p>Nav</p>
+        </div>
+        <div class="article"> Article
+            <div class="cell">
+                <p>Article Header</p>
+            </div>
+            <div class="cell">
+                <p id="main">Main</p>
+            </div>
+        </div>
+        <div class="section">
+            <p>Section</p>
+        </div>
+        <div class="aside">
+            <p>Aside</p>
+        </div>
+        <div class="footer">
+            <p>Footer</p>
+        </div>
+    </div>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+        }
+        .body {
+            display: flex;
+            flex-direction: column;
+            background-color: rgb(0, 195, 0);
+        }
+        div {
+            display: flex;
+            flex-direction: column;
+            border: 0px none black;
+            padding: 20px 20px;
+            gap: 20px;
+            background-color: rgb(156, 255, 153);
+        }
+        #main {
+            height: 200px;
+        }
+        .page_header {grid-area: page_header;}
+        .nav {grid-area: nav;}
+        .aritcle {grid-area: article;}
+        .aside {grid-area: aside;}
+        .section {grid-area: section;}
+        .footer {grid-area: footer;}
+        .cell {
+            background-color: rgb(228, 255, 199);
+        }
+        @media (min-width: 1000px) {
+            .body {
+                display: grid;
+                grid-template-areas: 
+                    "page_header page_header"
+                    "nav nav"
+                    "article aside"
+                    "section section"
+                    "footer footer"
+                ;
+            }
+        }
+    </style>
+</body>
+</html>

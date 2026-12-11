@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my website</title>
+</head>
+<body>
+    <div id="Header">
+        <h1 id="welcome">Welcome!!</h1>
+        <div id="buttonsContainer" class="buttons"></div>
+    </div>
+    <div id="items">
+
+    </div>
+    <script>
+        let buttons = document.getElementById("buttonsContainer");
+        for (let i = 0; i < 3; i ++) {
+            const button = document.createElement("button");
+            button.textContent = "button " + i;
+            buttons.append(button);
+        }
+
+        async function readData() {
+            const response = await fetch("images.json");
+            const images = await response.json();
+            const items = document.getElementById("items");
+            
+            
+            images.forEach(image => {
+                const card = document.createElement("article");
+                const picture = document.createElement("img");
+                const name = document.createElement("p");
+
+                card.className = "image-card";
+
+                picture.src = image.url;
+                picture.alt = image.title;
+                name.textContent = image.title;
+
+                card.append(name, picture)
+                items.append(card);
+            });
+        }
+        readData();
+    </script>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            background: #f3f4f6;
+        }
+
+        #Header {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-areas: 
+                "welcome . buttons"
+            ;
+            padding: 32px 20px;
+            text-align: center;
+            background: #243b53;
+            color: white;
+        }
+
+        #welcome {
+            grid-area: welcome;
+        }
+
+        #buttonsContainer {
+            grid-area: buttons;
+        }
+        
+        #items {
+            max-width: 1100px;
+            height: auto;
+            margin: 0 auto;
+            padding: 24px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .image-card {
+            overflow: hidden;
+            border-radius: 10px;
+            background: white;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+        }
+
+        .image-card img {
+            display: block;
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+        }
+
+        .image-card p {
+            font-family: sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 12px 16px;
+        }
+    </style>
+</body>
+</html>
