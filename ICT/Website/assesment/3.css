@@ -1,0 +1,164 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+    gap: 50px;
+    border: solid;
+    height: auto;
+    width: auto;
+    padding: 50px;
+    align-self: center;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px;
+    padding: 5px;
+    height: auto;
+    width: auto;
+    background-color: lightgray;
+}
+
+.box2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding: 5px;
+    height: 300px;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.box3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    padding: 5px;
+    height: 300px;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.box4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding: 5px;
+    height: 300px;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.child1 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding: 5px;
+    background-color: orange;
+}
+
+.child2 {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    gap: 5px;
+    padding: 5px;
+    background-color: orange;
+}
+
+.child3 {
+    display: flex;
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    padding: 5px;
+    background-color: orange;
+}
+
+.child4 {
+    display: flex;
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    gap: 5px;
+    background-color: orange;
+}
+
+.item11 {
+    background-color: rgb(79, 153, 243);
+    height: 60px;
+    width: 100%;
+}
+
+.item12 {
+    background-color: rgb(79, 153, 243);
+    height: 60px;
+    width: 100%;
+}
+
+.item13 {
+    background-color: rgb(79, 153, 243);
+    height: 60px;
+    width: 100%;
+}
+
+.item21 {
+    background-color: rgb(79, 153, 243);
+    width: 60px;
+    height: 100%;
+}
+
+.item22 {
+    background-color: rgb(79, 153, 243);
+    width: 60px;
+    height: 100%;
+}
+
+.item23 {
+    background-color: rgb(79, 153, 243);
+    width: 60px;
+    height: 100%;
+}
+
+.item31 {
+    background-color: rgb(79, 153, 243);
+    height: 60px;
+    width: 100%;
+}
+
+.item32 {
+    background-color: rgb(79, 153, 243);
+    height: 60px;
+    width: 100%;
+}
+
+.item33 {
+    background-color: rgb(79, 153, 243);
+    height: 60px;
+    width: 100%;
+}
+
+.item41 {
+    background-color: rgb(79, 153, 243);
+    width: 60px;
+    height: 100%;
+}
+
+.item42 {
+    background-color: rgb(79, 153, 243);
+    width: 60px;
+    height: 100%;
+}
+
+.item43 {
+    background-color: rgb(79, 153, 243);
+    width: 60px;
+    height: 100%;
+}

@@ -1,0 +1,196 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+.main {
+    display: grid;
+    grid-template-rows: auto auto;
+    border: solid;
+    border-radius: 5px;
+    height: auto;
+    width: auto;
+    padding: 50px;
+    align-self: center;
+}
+
+.container1 {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding: 30px;
+    gap: 30px;
+}
+
+.container2 {
+    display: grid;
+    justify-content: center;
+    padding: 30px;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: row;
+    border: solid;
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+    gap: 5px;
+    background-color: lightsalmon;
+}
+
+.box2 {
+    display: flex;
+    flex-direction: column;
+    border: solid;
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+    gap: 5px;
+    background-color: lightsalmon;
+}
+
+.box3 {
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: 
+        "A1 A1 A2"
+        "A3 A4 A2"
+        "A5 A4 A2";
+    border: solid;
+    width: 400px;
+    height: 400px;
+    padding: 5px;
+    gap: 5px;
+    background-color: lightsalmon;
+}
+
+.child11 {
+    border: solid;
+    width: 100%;
+    padding: 5px;
+    background-color: lightblue;
+}
+
+.child12 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    border: solid;
+    width: 100%;
+    padding: 5px;
+    background-color: lightblue;
+}
+
+.child13 {
+    border: solid;
+    width: 100%;
+    padding: 5px;
+    background-color: lightblue;
+}
+
+.child21 {
+    border: solid;
+    height: 100%;
+    background-color: lightblue;
+}
+
+.child22 {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+    border: solid;
+    height: 100%;
+    padding: 5px;
+    background-color: lightblue;
+}
+
+.child23 {
+    border: solid;
+    height: 100%;
+    background-color: lightblue;
+}
+
+.squ11 {
+    border: solid;
+    height: 100%;
+    background-color: lightgreen;
+}
+
+.squ12 {
+    border: solid;
+    height: 100%;
+    background-color: lightgreen;
+}
+
+.squ13 {
+    border: solid;
+    height: 100%;
+    background-color: lightgreen;
+}
+
+.squ21 {
+    border: solid;
+    width: 100%;
+    background-color: lightgreen;
+}
+
+.squ22 {
+    border: solid;
+    width: 100%;
+    background-color: lightgreen;
+}
+
+.squ23 {
+    border: solid;
+    width: 100%;
+    background-color: lightgreen;
+}
+
+.A1 {
+    grid-area: A1;
+    border: solid;
+    background-color: lightblue;
+}
+
+.A2 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    padding: 5px;
+    grid-area: A2;
+    border: solid;
+    background-color: lightblue;
+}
+
+.A3 {
+    grid-area: A3;
+    border: solid;
+    background-color: lightblue;
+}
+
+.A4 {
+    grid-area: A4;
+    border: solid;
+    background-color: lightblue;
+}
+
+.A5 {
+    grid-area: A5;
+    border: solid;
+    background-color: lightblue;
+}
+
+.B1 {
+    border: solid;
+    height: 100%;
+    background-color: lightgreen;
+}
+
+.B2 {
+    border: solid;
+    height: 100%;
+    background-color: lightgreen;
+}
+

@@ -1,0 +1,94 @@
+body {
+    display: flex;
+    justify-content: center;
+}
+
+p {
+    margin: 0;
+    font-size: 30px;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+    gap: 50px;
+    border: solid;
+    height: auto;
+    width: auto;
+    padding: 50px;
+    align-self: center;
+}
+
+.box1 {
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    padding: 5px;
+    height: auto;
+    width: auto;
+    background-color: lightgray;
+}
+
+.box2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    padding: 5px;
+    height: 300px;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.box3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 5px;
+    height: 300px;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.box4 {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding: 5px;
+    height: 300px;
+    width: 300px;
+    background-color: lightgray;
+}
+
+.child1 {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: orange;
+}
+
+.child2 {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: orange;
+}
+
+.child3 {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: orange;
+}
+
+.child4 {
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+    background-color: orange;
+}
+
